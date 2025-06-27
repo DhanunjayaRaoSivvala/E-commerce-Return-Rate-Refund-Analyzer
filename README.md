@@ -1,4 +1,4 @@
-# 🛍️ E-commerce Return Rate & Refund Risk Analyzer
+# 🛍️ E-commerce Return Rate & Refund  Analyzer
 
 This project helps identify high-return products, unreliable sellers, and pin codes with long refund delays using Python, SQL (SQLite), and data visualizations via Seaborn and Matplotlib.
 
